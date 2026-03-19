@@ -1,0 +1,27 @@
+{
+  "name": "auth-system-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js && node --check config/cookies.js && node --check config/cors.js && node --check config/db.js && node --check config/env.js && node --check controllers/authController.js && node --check controllers/adminController.js && node --check controllers/calendarController.js && node --check controllers/expenseController.js && node --check controllers/fileController.js && node --check controllers/goalController.js && node --check controllers/habitController.js && node --check controllers/noteController.js && node --check controllers/notificationController.js && node --check controllers/taskController.js && node --check controllers/userController.js && node --check middleware/authMiddleware.js && node --check middleware/errorMiddleware.js && node --check middleware/rateLimiter.js && node --check middleware/requestLogger.js && node --check middleware/roleMiddleware.js && node --check middleware/sanitizeRequest.js && node --check middleware/uploadMiddleware.js && node --check middleware/validateRequest.js && node --check models/attachmentSchema.js && node --check models/CalendarEvent.js && node --check models/Expense.js && node --check models/Goal.js && node --check models/Habit.js && node --check models/Note.js && node --check models/Notification.js && node --check models/Task.js && node --check models/User.js && node --check routes/adminRoutes.js && node --check routes/authRoutes.js && node --check routes/calendarRoutes.js && node --check routes/expenseRoutes.js && node --check routes/fileRoutes.js && node --check routes/goalRoutes.js && node --check routes/habitRoutes.js && node --check routes/noteRoutes.js && node --check routes/notificationRoutes.js && node --check routes/taskRoutes.js && node --check routes/userRoutes.js && node --check utils/AppError.js && node --check utils/apiResponse.js && node --check utils/asyncHandler.js && node --check utils/fileStorage.js && node --check utils/generateToken.js && node --check utils/hashToken.js && node --check utils/notificationSync.js && node --check utils/requestMeta.js && node --check utils/serializeAttachment.js && node --check utils/serializeCalendarEvent.js && node --check utils/serializeExpense.js && node --check utils/serializeGoal.js && node --check utils/serializeHabit.js && node --check utils/serializeNote.js && node --check utils/serializeNotification.js && node --check utils/serializeTask.js && node --check utils/serializeUser.js && node --check utils/validation.js && node --check validators/adminValidators.js && node --check validators/authValidators.js && node --check validators/calendarValidators.js && node --check validators/expenseValidators.js && node --check validators/fileValidators.js && node --check validators/goalValidators.js && node --check validators/habitValidators.js && node --check validators/noteValidators.js && node --check validators/notificationValidators.js && node --check validators/taskValidators.js && node --check validators/userValidators.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
